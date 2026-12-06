@@ -1,24 +1,61 @@
-1. 1. Create Virtual Environment (test)
-    > python -m venv .venv
+HealthLink – Local Setup and Docker Instructions
 
-2. If there are some auth error while activating venv then run below command
-    > Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+1.  Create a Virtual Environment (Test)
 
-3. Activate venv
-	> .\.venv\Scripts\Activate
-	
-4. create requirements.txt
-   run: pip install -r requirements.txt
+    Run the following command to create a virtual environment:
 
-5. Run API seprately 
-    Python main.py
+    python -m venv .venv
 
-6. open different terminal and activate Virtual env.
-    streamlit run ui/streamlit_app.py
+2.  Configure the PowerShell Execution Policy (If Required)
 
-7. Stretmlint UI will communicate with back end api. FE and BE both have the saperate url
+    If you encounter an authorization error while activating the virtual
+    environment, run:
 
-8. We have the Dockerfile and docker-compose.yml based on that below command will build docker. We will be able to see docker image in docker deskptop. It will auto tacke required config from .env. 
-   docker compose up --build
-   Run API URL - http://localhost:8000/docs
-   
+    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+3.  Activate the Virtual Environment
+
+    Run:
+
+    ..venv
+
+4.  Install Project Dependencies
+
+    Create the requirements.txt file, if it does not already exist, and
+    install the required packages:
+
+    pip install -r requirements.txt
+
+5.  Run the Backend API
+
+    Open a terminal and start the backend API separately:
+
+    python main.py
+
+6.  Run the Streamlit Frontend
+
+    Open a separate terminal, activate the virtual environment, and
+    start the Streamlit application:
+
+    ..venv streamlit run ui/streamlit_app.py
+
+7.  Frontend and Backend Communication
+
+    The Streamlit UI communicates with the backend API. The frontend and
+    backend run at separate URLs.
+
+8.  Build and Run the Application Using Docker
+
+    The project includes a Dockerfile and a docker-compose.yml file.
+    These files define the Docker build and service configuration.
+
+    Run the following command to build the Docker image and start the
+    services:
+
+    docker compose up –build
+
+    The required configuration will be loaded from the .env file, as
+    configured in the Docker files. You can view the generated Docker
+    image and running containers in Docker Desktop.
+
+    API URL: http://localhost:8000/docs
