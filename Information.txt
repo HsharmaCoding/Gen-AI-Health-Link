@@ -1,0 +1,24 @@
+1. 1. Create Virtual Environment
+    > python -m venv .venv
+
+2. If there are some auth error while activating venv then run below command
+    > Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+3. Activate venv
+	> .\.venv\Scripts\Activate
+	
+4. create requirements.txt
+   run: pip install -r requirements.txt
+
+5. Run API seprately 
+    Python main.py
+
+6. open different terminal and activate Virtual env.
+    streamlit run ui/streamlit_app.py
+
+7. Stretmlint UI will communicate with back end api. FE and BE both have the saperate url
+
+8. We have the Dockerfile and docker-compose.yml based on that below command will build docker. We will be able to see docker image in docker deskptop. It will auto tacke required config from .env. 
+   docker compose up --build
+   Run API URL - http://localhost:8000/docs
+   
