@@ -22,3 +22,28 @@
    docker compose up --build
    Run API URL - http://localhost:8000/docs
    
+9. Go to artifact in google clout and create repo healthlink
+
+10. Push code to the git hub 
+
+11. Once the code is deployed to to GCP. We will have the API URL we just need to point locale streamlit into deployed api utl. We have deployed only API. We have not deployed UI. So we can test locally by pointing API.
+    a. Update the API_BASE_URL url value with your generated url.
+    b. Current Working URL = "https://healthlink-451158903429.asia-south1.run.app"
+
+12. We can verify url in GCP cloud run. We will see healthlink url over there 
+
+13. It's CI/CD so whenever we will have any changes git action will push changes to the google cloud.
+
+14. We have following important file for CI/CD
+    a. Dockerfile 
+    b. docker-compose.yml
+    c. deploy.yaml (git action)
+
+15. We dont need to push .env file. We need to create same variable what we have in .env in git Setting - Secrets and Variables - Actions. Create multiple repository secret same as .env keys. It will be secure.
+
+
+
+
+
+
+
